@@ -33,6 +33,12 @@ Así, con el ejemplo anterior, podríamos romper la clase Animal, que actualment
 
 Despues de segregar los comportamientos podemos hacer que los objetos se conformen a los protocolos que necesita siendo asi:
 
+![SOLID](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/consulta-2bim-XavierChavez916/main/solid_4.png)
+
+![SOLID](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/consulta-2bim-XavierChavez916/main/solid_5.png)
+
+![SOLID](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/consulta-2bim-XavierChavez916/main/solid6_.png)
+
 
 El Principio de Segregación de Interfaces ayuda a poder crear nuestra arquitectura utilizando la composición de protocolos o interfaces, evitando así los Fat Interfaces que en la mayoría de los casos obligan a dejar métodos vacíos o lanzar errores en aquellos métodos que no tiene sentido implementar. 
 Cuando «contaminas» una interfaz o protocolo con muchos métodos, que hacen diferentes cosas, acabas teniendo los siguientes problemas:
